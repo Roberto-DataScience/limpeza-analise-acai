@@ -1,0 +1,323 @@
+ID Pedido,Data do Pedido,Cliente,Bairro,Cidade,Produto,Tamanho,Quantidade,Valor Total,Forma de Pagamento,Avaliação
+34,2026-09-26,Caio Barreto,Centro,Lauro de Freitas,acai tradicional,500ml,1,"R$ 19,90",Pix,4
+134,2026-09-01,Iara Melo,Ipitanga,Lauro de Freitas,CUPUAÇU,300ml,3,"R$ 47,70",Pix,2
+189,2026-08-01,Hugo Alves,Brotas,Salvador,Açaí Tradicional,300ml,2,"R$ 29,80",Cartão de Crédito,5
+30,2026-07-18,João Pedro,Vilas do Atlântico,Lauro de freitas,Acai com Banana,700ml,1,"R$ 28,90",Pix,4
+151,2026-09-12,Kaique Reis,Pituba,Salvador,Açaí Premium,500ml,1,"R$ 26,90",Cartão de Crédito,5
+268,23/07/2026,Nina Freitas,Centro,Lauro de Freitas,Açaí com Banana,500ml,4,"R$ 91,60",PIX,5
+140,2026-08-11,Eduarda Rocha,Brotas,Salvador,Cupuaçu,500ml,2,"R$ 43,80",Cartão de Crédito,4
+45,16/07/2026,,Ondina,Salvador,Acai com Banana,500ml,1,"R$ 22,90",debito,5
+56,31/08/2026,Otávio Ramos,Itapuã,Salvador,Açaí Tradicional,700ml,1,"R$ 25,90",Cartão de Débito,5
+216,2026-09-10,Luana Silva,Ondina, Salvador,açaí com banana,700ml,,"R$ 28,90",Cartão de Débito,4
+295,2026-09-09,Duda Farias,Pituba,Salvador ,Açaí Tradicional,300ml,1,"R$ 14,90",Cartão de Crédito,4
+5,30/08/2026,Duda Farias,Rio Vermelho,Salvador ,Açaí Tradicional,700ml,1,"R$ 25,90",dinheiro,5
+38,07/08/2026,João Pedro,Rio Vermelho,Salvador,Cupuaçu,300ml,1,"R$ 15,90",Pix,3
+307,30/08/2026,Helô Queiroz,Ipitanga,lauro de freitas,Açaí Tradicional,700ml,2,"R$ 51,80",PIX,2
+253,26/07/2026,Jéssica Andrade,Imbuí,Salvador,Açaí Premium ,500ml,2,"R$ 53,80",Dinheiro,4
+106,15/09/2026,Jéssica Andrade,Brotas,Salvador,Açaí Premium,500ml,1,"R$ 26,90",Pix,2
+19,31/07/2026,Tiago Matos,Itapuã,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Pix,1
+62,2026-08-07,Hugo Alves,Imbuí,Salvador,Açaí com Banana,500ml,1,"R$ 22,90",Cartão de Crédito,5
+51,25/07/2026,Bruno Lima,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,500ml,3,"R$ 59,70",Pix,4
+11,12/07/2026,Paula Teles,Ipitanga,Lauro de freitas,Açaí Tradicional,700ml,2,"R$ 51,80",Dinheiro,3
+195,15/07/2026,Fabi Correia,Rio Vermelho,Salvador,cupuaçu,500ml,1,"R$ 21,90",Pix,3
+236,2026-07-03,Iara Melo,Barra,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Pix,5
+14,28/09/2026,Paula Teles,Itapuã,salvador,Açaí com Banana,500ml,2,"R$ 45,80",Pix,5
+152,29/09/2026,Wesley Prado,Ipitanga,Lauro de Freitas,Milkshake de Açaí,500ml,1,"R$ 23,90",Pix,4
+228,21/07/2026,Hugo Alves,Ipitanga,lauro de freitas,AÇAÍ TRADICIONAL,300ml,1,"R$ 14,90",Cartão de Crédito,3
+137,16/08/2026,Otávio Ramos,Brotas,Salvador,Cupuaçu,500ml,2,"R$ 43,80",Cartão de Débito,2
+120,2026-08-08,Ana Souza,Rio Vermelho, Salvador,AÇAÍ TRADICIONAL,500ml,3,"R$ 59,70",Dinheiro,5
+31,07/08/2026,Enzo Moura,Itapuã,SALVADOR,AÇAÍ TRADICIONAL,500ml,1,"R$ 19,90",Cartão de Crédito,4
+211,31/07/2026,Eduarda Rocha,Barra,Salvador,açaí com banana,500ml,4,"R$ 91,60",Cartão de Débito,
+49,2026-07-05,Felipe Costa,Ondina,Salvador,Açaí Tradicional,300ml,1,"R$ 14,90",Crédito,4
+33,2026-08-01,João Pedro,Itapuã,Salvador,Açaí Premium,300ml,2,"R$ 39,80",Pix,4
+84,2026-07-11,Wesley Prado,Ondina,Salvador,cupuaçu,500ml,2,"R$ 43,80",Pix,4
+73,2026-08-28,Jéssica Andrade,Centro,Lauro de Freitas,Açaí  Tradicional,300ml,1,"R$ 14,90",Cartão de Crédito,1
+213,2026-09-30,Duda Farias,Brotas,Salvador,Açaí Premium,300ml,1,"R$ 19,90",Dinheiro,5
+17,11/09/2026,Wesley Prado,Rio Vermelho,Salvador,Açaí Premium,500ml,1,"R$ 26,90",Crédito,5
+72,2026-09-03,Nina Freitas,Centro,Lauro de Freitas,Cupuaçu,500ml,2,"R$ 43,80",Crédito,4
+56,31/08/2026,Otávio Ramos,Itapuã,Salvador,Açaí Tradicional,700ml,1,"R$ 25,90",Cartão de Débito,5
+115,23/08/2026,Ana Souza,Centro,Lauro de Freitas,Cupuaçu,500ml,3,"R$ 65,70",Pix,2
+224,2026-09-07,Luana Silva,Ondina,Salvador,milkshake de açaí,500ml,2,"R$ 47,80",Cartão de Crédito,4
+174,2026-09-11,Vitória Lopes,Rio Vermelho,Salvador,Açaí com Banana,700ml,1,"R$ 28,90",Cartão de Crédito,4
+64,23/09/2026,Ian Vasconcelos,Barra,Salvador,milkshake de açaí,300ml,1,"R$ 17,90",Pix,5
+205,22/08/2026,Vitória Lopes,Rio Vermelho,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",PIX,4
+248,2026-07-04,Ian Vasconcelos,Itapuã,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Cartão de Débito,4
+297,2026-08-08,Sara Pinto,Brotas,Salvador ,Cupuaçu,300ml,1,"R$ 15,90",Pix,3
+177,2026-07-21,Kaique Reis,Itapuã,Salvador,Milkshake de Açaí,500ml,4,"R$ 95,60",Dinheiro,5
+96,2026-09-04,João Pedro,Centro,Lauro de Freitas,Açaí Premium,500ml,3,"R$ 80,70",Cartão de Crédito,5
+265,27/08/2026,Carla Dias,Rio Vermelho,Salvador,Açaí Premium,500ml,1,"R$ 26,90",Cartão de Crédito,3
+261,2026-07-01,Fabi Correia,Vilas do Atlântico,Lauro de Freitas,Milkshake de Açaí,500ml,2,"R$ 47,80",Cartão de Crédito,2
+278,25/08/2026,Diego Santos,Pituba,Salvador,Açaí Tradicional,300ml,3,"R$ 44,70",pix,5
+29,2026-07-22,Ian Vasconcelos,Ondina,Salvador,Açaí com Banana,700ml,1,"R$ 28,90",cartao credito,5
+88,2026-08-01,Ian Vasconcelos,Barra,Salvador,milkshake de açaí,500ml,1,"R$ 23,90",Cartão de Crédito,5
+183,2026-09-12,Helô Queiroz,Rio Vermelho,Salvador,CUPUAÇU,300ml,1,"R$ 15,90",PIX,2
+305,2026-09-03,João Pedro,Centro,Lauro de Freitas,Açaí Premium ,500ml,1,"R$ 26,90",Cartão de Débito,4
+235,2026-09-21,Wesley Prado,Barra,salvador,Milkshake de Açaí,700ml,1,"R$ 29,90",Dinheiro,4
+237,2026-08-11,Hugo Alves,Rio Vermelho,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Pix,2
+257,2026-07-28,Bruno Lima,Ondina,SALVADOR,açaí com banana,500ml,1,"R$ 22,90",Cartão de Crédito,4
+108,10/08/2026,Carla Dias,Imbuí,Salvador,acai tradicional,500ml,1,"R$ 19,90",Cartão de Crédito,5
+217,17/08/2026,Bruno Lima,Vilas do Atlântico,Lauro de Freitas,cupuaçu,700ml,1,"R$ 27,90",Cartão de Débito,4
+136,16/09/2026,Hugo Alves,Ipitanga,Lauro de Freitas,milkshake de açaí,300ml,1,"R$ 17,90",Pix,5
+162,2026-08-13,Paula Teles,Vilas do Atlântico,Lauro de Freitas,Milkshake de Açaí,500ml,2,"R$ 47,80",PIX,5
+262,2026-09-01,Luana Silva,Itapuã,salvador,Açaí com Banana,700ml,1,"R$ 28,90",Pix,5
+110,30/09/2026,Otávio Ramos,Centro,Lauro de Freitas,Açaí Premium,700ml,1,"R$ 33,90",Pix,4
+309,2026-09-21,Vitória Lopes,Rio Vermelho,salvador,Milkshake de Açaí,700ml,1,"R$ 29,90",Cartão de Débito,3
+251,27/07/2026,Kaique Reis,Barra,Salvador,açaí com banana,500ml,4,"R$ 91,60",Cartão de Crédito,5
+78,2026-08-07,Eduarda Rocha,Imbuí,Salvador,milkshake de açaí,700ml,1,"R$ 29,90",Cartão de Débito,4
+220,23/09/2026,Enzo Moura,Ipitanga,Lauro de Freitas,Milkshake de Açaí,500ml,1,"R$ 23,90",Crédito,5
+83,2026-09-02,Gabi Nunes,Barra,Salvador ,Milkshake de Açaí,300ml,1,"R$ 17,90",Pix,4
+283,02/08/2026,Ana Souza,Ondina, Salvador,Açaí com Banana,300ml,1,"R$ 16,90",Cartão de Crédito,3
+74,22/07/2026,Ana Souza,Centro,Lauro de Freitas,Açaí Premium,500ml,1,"R$ 26,90",,5
+160,2026-09-07,Yara Gomes,Centro,Lauro de Freitas,Acai com Banana,500ml,2,"R$ 45,80",Pix,4
+276,2026-07-15,Hugo Alves,Brotas,Salvador,Açaí Premium,500ml,2,"R$ 53,80",Pix,5
+170,24/07/2026,João Pedro,Barra,Salvador,Milkshake de Açaí,300ml,1,"R$ 17,90",Crédito,
+71,29/08/2026,Tiago Matos,Barra,Salvador,acai tradicional,500ml,2,"R$ 39,80",Cartão de Débito,4
+154,2026-07-06,Luana Silva,Imbuí,Salvador,acai tradicional,300ml,1,"R$ 14,90",Dinheiro,5
+163,2026-08-08,Vitória Lopes,Pituba,Salvador,Açaí com Banana,700ml,1,"R$ 28,90",Crédito,3
+229,2026-07-18,Fabi Correia,Brotas,salvador,Açaí com Banana,700ml,1,"R$ 28,90",Pix,4
+182,24/08/2026,Marcos Brito,Pituba,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",pix,5
+282,10/09/2026,Bruno Lima,Ondina,salvador,Milkshake de Açaí,500ml,3,"R$ 71,70",Cartão de Crédito,4
+36,2026-09-28,João Pedro,Pituba,SALVADOR,Açaí  Tradicional,300ml,1,"R$ 14,90",debito,3
+200,11/09/2026,Gabi Nunes,Imbuí,Salvador,Cupuaçu,500ml,2,"R$ 43,80",pix,3
+187,2026-07-11,Ana Souza,Rio Vermelho,salvador,Açaí com Banana,300ml,4,"R$ 67,60",dinheiro,1
+24,2026-07-08,Tiago Matos,Ondina,SALVADOR,Açaí com Banana,500ml,1,"R$ 22,90",Cartão de Débito,4
+146,2026-08-22,Luana Silva,Barra,SALVADOR,Milkshake de Açaí,700ml,3,"R$ 89,70",Cartão de Crédito,4
+304,20/08/2026,Nina Freitas,Rio Vermelho,SALVADOR,Açaí Premium ,300ml,3,"R$ 59,70",Cartão de Crédito,4
+125,2026-08-25,Wesley Prado,Rio Vermelho,Salvador,AÇAÍ TRADICIONAL,300ml,1,"R$ 14,90",Pix,4
+306,2026-09-04,Tiago Matos,Pituba,Salvador,Açaí Tradicional,500ml,3,"R$ 59,70",Pix,4
+18,2026-07-25,Eduarda Rocha,Ondina,Salvador,Acai com Banana,500ml,1,"R$ 22,90",Cartão de Débito,2
+166,2026-09-03,Eduarda Rocha,Ondina,Salvador,AÇAÍ TRADICIONAL,700ml,1,"R$ 25,90",Pix,5
+145,2026-09-01,Marcos Brito,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,1,"R$ 14,90",pix,5
+7,2026-07-04,,Pituba,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",debito,1
+4,2026-07-11,Rafael Cruz,Vilas do Atlântico,Lauro de freitas,cupuaçu,700ml,1,"R$ 27,90",Cartão de Crédito,1
+272,2026-07-07,Diego Santos,Imbuí,Salvador,Cupuaçu,500ml,4,"R$ 87,60",Cartão de Crédito,2
+287,2026-07-28,Bruno Lima,Ondina,Salvador,Açaí  Tradicional,500ml,2,"R$ 39,80",Pix,5
+8,2026-07-22,Duda Farias,Brotas,Salvador,Açaí Tradicional,700ml,2,"R$ 51,80",Cartão de Débito,1
+144,2026-08-17,Ian Vasconcelos,Barra,SALVADOR,Açaí Premium,500ml,1,"R$ 26,90",Cartão de Crédito,5
+26,27/08/2026,Rafael Cruz,Rio Vermelho, Salvador,CUPUAÇU,500ml,1,"R$ 21,90",PIX,4
+239,22/09/2026,Kaique Reis,Centro,lauro de freitas,Milkshake de Açaí,500ml,1,"R$ 23,90",Cartão de Crédito,4
+179,2026-09-21,Helô Queiroz,Brotas,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Dinheiro,5
+250,2026-09-21,Gustavo Paim,Brotas,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Crédito,5
+215,24/09/2026,Ian Vasconcelos,Vilas do Atlântico,Lauro de Freitas,Açaí Premium,500ml,3,"R$ 80,70",Cartão de Crédito,4
+301,2026-09-22,Ana Souza,Brotas,Salvador,Açaí Tradicional,300ml,3,"R$ 44,70",Cartão de Crédito,4
+210,2026-08-11,Caio Barreto,Imbuí,SALVADOR,Açaí Tradicional,300ml,2,"R$ 29,80",Cartão de Crédito,5
+172,2026-08-03,Tiago Matos,Pituba,Salvador,Açaí com Banana,700ml,1,"R$ 28,90",Cartão de Crédito,4
+219,2026-09-23,Diego Santos,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,3,"R$ 44,70",cartao credito,3
+148,2026-07-26,Eduarda Rocha,Ondina,Salvador,Cupuaçu,500ml,1,"R$ 21,90",Pix,4
+201,2026-09-27,Wesley Prado,Vilas do Atlântico,lauro de freitas,Açaí com Banana,700ml,2,"R$ 57,80",Pix,0
+104,2026-09-21,Eduarda Rocha,Pituba,SALVADOR,Açaí com Banana,500ml,4,"R$ 91,60",Pix,5
+123,2026-08-08,Fabi Correia,Imbuí,Salvador,Cupuaçu,300ml,1,"R$ 15,90",Cartão de Crédito,1
+217,17/08/2026,Bruno Lima,Vilas do Atlântico,Lauro de Freitas,cupuaçu,700ml,1,"R$ 27,90",Cartão de Débito,4
+176,16/08/2026,Hugo Alves,Barra,Salvador,Açaí Premium,700ml,1,"R$ 33,90",Pix,5
+303,03/09/2026,Bruno Lima,Barra,Salvador,Açaí Tradicional,300ml,,"R$ 29,80",Cartão de Crédito,5
+292,2026-07-14,Vitória Lopes,Brotas,Salvador,açaí com banana,500ml,4,"R$ 91,60",Cartão de Crédito,5
+57,2026-09-15,Wesley Prado,Ipitanga,Lauro de Freitas,Açaí com Banana,500ml,1,"R$ 22,90",Crédito,4
+267,08/08/2026,Rafael Cruz,Rio Vermelho,Salvador,milkshake de açaí,500ml,1,"R$ 23,90",Cartão de Débito,3
+290,12/07/2026,Fabi Correia,Ondina, Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",pix,
+87,2026-08-23,Felipe Costa,Itapuã,Salvador,milkshake de açaí,500ml,3,"R$ 71,70",Cartão de Crédito,4
+155,2026-07-28,Iara Melo,Ondina,Salvador,Milkshake de Açaí,500ml,2,"R$ 47,80",Dinheiro,5
+90,2026-08-03,Otávio Ramos,Ondina,SALVADOR,Cupuaçu,300ml,3,"R$ 47,70",Cartão de Crédito,4
+264,2026-08-18,Otávio Ramos,Pituba,Salvador,Açaí com Banana,300ml,3,"R$ 50,70",Pix,2
+97,2026-09-14,Carla Dias,Imbuí,Salvador,cupuaçu,700ml,1,"R$ 27,90",Cartão de Crédito,2
+105,2026-09-03,Otávio Ramos,Itapuã,SALVADOR,Açaí com Banana,500ml,1,"R$ 22,90",Cartão de Débito,5
+233,2026-09-26,Fabi Correia,Itapuã,Salvador,Açaí com Banana,500ml,1,"R$ 22,90",Cartão de Crédito,3
+135,2026-09-25,Gustavo Paim,Ipitanga,Lauro de Freitas,Açaí Tradicional,500ml,1,"R$ 19,90",debito,4
+291,13/07/2026,Luana Silva,Pituba,salvador,Açaí Tradicional,500ml,1,"R$ 19,90",dinheiro,4
+50,2026-07-07,Hugo Alves,Ondina,salvador,Acai com Banana,500ml,1,"R$ 22,90",Cartão de Crédito,3
+35,05/07/2026,Luana Silva,Brotas,SALVADOR,Açaí com Banana,500ml,1,"R$ 22,90",Pix,2
+256,2026-08-31,João Pedro,Ondina,Salvador,Açaí com Banana,500ml,1,"R$ 22,90",Pix,3
+149,01/08/2026,Helô Queiroz,Imbuí,Salvador,acai tradicional,300ml,2,"R$ 29,80",Pix,5
+260,2026-07-08,Diego Santos,Pituba,Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",Dinheiro,5
+44,13/09/2026,Gabi Nunes,Brotas,Salvador,Milkshake de Açaí,700ml,1,"R$ 29,90",Crédito,5
+116,2026-09-08,Vitória Lopes,Pituba,Salvador,AÇAÍ TRADICIONAL,300ml,2,"R$ 29,80",Crédito,5
+187,2026-07-11,Ana Souza,Rio Vermelho,salvador,Açaí com Banana,300ml,4,"R$ 67,60",dinheiro,1
+12,2026-08-02,Luana Silva,Ondina,Salvador,Cupuaçu,500ml,2,"R$ 43,80",PIX,2
+158,2026-08-31,Nina Freitas,Imbuí,Salvador,AÇAÍ TRADICIONAL,500ml,1,"R$ 19,90",Cartão de Débito,3
+294,2026-07-11,Paula Teles,Ondina,Salvador,Açaí Premium,300ml,2,"R$ 39,80",Pix,4
+109,2026-07-08,Jéssica Andrade,Barra,Salvador,açaí premium,300ml,1,"R$ 19,90",Cartão de Crédito,1
+280,2026-08-04,Felipe Costa,Barra,Salvador,Cupuaçu,500ml,1,"R$ 21,90",Pix,3
+91,17/08/2026,Marcos Brito,Barra,Salvador,Cupuaçu,700ml,2,"R$ 55,80",Cartão de Débito,3
+28,2026-08-01,Marcos Brito,Itapuã,SALVADOR,Açaí Tradicional,700ml,1,"R$ 25,90",PIX,4
+22,2026-08-15,Carla Dias,Imbuí,Salvador,açaí com banana,700ml,1,"R$ 28,90",Cartão de Crédito,5
+273,2026-09-22,Rafael Cruz,Centro,lauro de freitas,Açaí Premium ,500ml,2,"R$ 53,80",Cartão de Débito,5
+55,05/08/2026,João Pedro,Ipitanga,Lauro de Freitas,Açaí Tradicional,500ml,1,"R$ 19,90",cartao credito,5
+287,2026-07-28,Bruno Lima,Ondina,Salvador,Açaí  Tradicional,500ml,2,"R$ 39,80",Pix,5
+197,23/08/2026,Caio Barreto,Centro,Lauro de freitas,Açaí com Banana,700ml,2,"R$ 57,80",Pix,5
+296,2026-08-06,Yara Gomes,Itapuã,Salvador,AÇAÍ TRADICIONAL,500ml,1,"R$ 19,90",Cartão de Crédito,4
+100,11/08/2026,Bruno Lima,Pituba,Salvador,Milkshake de Açaí,700ml,1,"R$ 29,90",cartao credito,5
+122,04/08/2026,Fabi Correia,Brotas,Salvador,Açaí com Banana,700ml,1,"R$ 28,90",pix,5
+227,08/08/2026,Wesley Prado,Centro,Lauro de Freitas,Açaí Tradicional,300ml,2,"R$ 29,80",Cartão de Crédito,5
+190,2026-07-22,Helô Queiroz,Imbuí,Salvador,Cupuaçu,500ml,1,"R$ 21,90",Cartão de Crédito,4
+61,2026-09-03,Diego Santos,Pituba,Salvador ,Açaí com Banana,300ml,2,"R$ 33,80",Dinheiro,2
+214,2026-08-07,Jéssica Andrade,Ondina,Salvador,Açaí Premium,500ml,1,"R$ 26,90",Pix,5
+281,08/07/2026,João Pedro,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,1,"R$ 14,90",debito,4
+240,29/07/2026,Duda Farias,Vilas do Atlântico,Lauro de freitas,Milkshake de Açaí,300ml,1,"R$ 17,90",Cartão de Crédito,2
+157,2026-08-11,Eduarda Rocha,Ondina,Salvador,CUPUAÇU,300ml,2,"R$ 31,80",Pix,2
+175,09/09/2026,Rafael Cruz,Pituba,Salvador,Açaí Tradicional,700ml,,"R$ 51,80",Pix,4
+252,23/08/2026,João Pedro,Itapuã,Salvador,Açaí com Banana,500ml,1,"R$ 22,90",Dinheiro,5
+288,2026-09-06,Hugo Alves,Ondina,Salvador,Açaí Tradicional,300ml,1,"R$ 14,90",Pix,3
+168,2026-07-23,Caio Barreto,Ondina,salvador,milkshake de açaí,500ml,1,"R$ 23,90",PIX,4
+300,2026-08-14,Iara Melo,Rio Vermelho,Salvador,Açaí com Banana,500ml,2,"R$ 45,80",Cartão de Crédito,3
+16,09/09/2026,Kaique Reis,Centro,Lauro de Freitas,Cupuaçu,500ml,1,"R$ 21,90",Cartão de Crédito,3
+23,2026-09-28,Jéssica Andrade,Itapuã,Salvador,açaí premium,500ml,1,"R$ 26,90",Pix,4
+188,2026-09-23,Jéssica Andrade,Itapuã,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Pix,4
+258,2026-08-14,Eduarda Rocha,Itapuã,Salvador,Açaí Tradicional,500ml,2,"R$ 39,80",Cartão de Crédito,5
+204,2026-07-26,Vitória Lopes,Brotas,Salvador,Milkshake de Açaí,300ml,1,"R$ 17,90",Cartão de Crédito,5
+199,2026-08-14,Ian Vasconcelos,Ipitanga,Lauro de freitas,Açaí Premium ,700ml,1,"R$ 33,90",PIX,5
+156,2026-09-17,Felipe Costa,Pituba,Salvador,Açaí Premium ,700ml,2,"R$ 67,80",Cartão de Crédito,5
+127,09/07/2026,Marcos Brito,Brotas,Salvador,Cupuaçu,500ml,1,"R$ 21,90",,4
+133,2026-09-12,Kaique Reis,Imbuí,Salvador,Cupuaçu,700ml,2,"R$ 55,80",Crédito,1
+6,2026-07-08,Luana Silva,Ondina,salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",Cartão de Crédito,5
+118,2026-08-24,Nina Freitas,Ondina,Salvador,Açaí Premium,500ml,1,"R$ 26,90",debito,5
+275,2026-08-31,Iara Melo,Rio Vermelho,Salvador ,AÇAÍ TRADICIONAL,700ml,4,"R$ 103,60",Pix,4
+185,2026-07-18,Fabi Correia,Rio Vermelho,salvador,Açaí com Banana,700ml,1,"R$ 28,90",dinheiro,4
+124,2026-09-01,Helô Queiroz,Brotas,Salvador,Acai com Banana,500ml,1,"R$ 22,90",Pix,4
+39,11/07/2026,Helô Queiroz,Centro,lauro de freitas,milkshake de açaí,500ml,1,"R$ 23,90",cartao credito,5
+186,2026-07-24,Ana Souza,Pituba,Salvador,Milkshake de Açaí,700ml,1,"R$ 29,90",pix,5
+141,2026-09-26,Bruno Lima,Imbuí,Salvador,milkshake de açaí,300ml,2,"R$ 35,80",dinheiro,3
+20,21/08/2026,Marcos Brito,Centro,Lauro de freitas,Cupuaçu,500ml,2,"R$ 43,80",Cartão de Crédito,
+93,2026-08-29,Marcos Brito,Ipitanga,Lauro de Freitas,Açaí com Banana,500ml,2,"R$ 45,80",dinheiro,4
+226,2026-08-10,Ana Souza,Pituba,Salvador,Açaí com Banana,700ml,1,"R$ 28,90",debito,3
+66,23/07/2026,Gabi Nunes,Brotas,Salvador,açaí premium,500ml,2,"R$ 53,80",debito,2
+222,30/07/2026,Ana Souza,Pituba,Salvador,Açaí Tradicional,700ml,1,"R$ 25,90",pix,5
+139,24/08/2026,Fabi Correia,Brotas,salvador,Açaí Tradicional,300ml,1,"R$ 14,90",debito,5
+95,2026-09-01,João Pedro,Itapuã,Salvador,Milkshake de Açaí,700ml,3,"R$ 89,70",Dinheiro,5
+65,25/08/2026,Wesley Prado,Brotas,SALVADOR,Açaí Tradicional,500ml,1,"R$ 19,90",Cartão de Débito,5
+234,26/07/2026,Ian Vasconcelos,Pituba,Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",dinheiro,5
+249,2026-07-31,Duda Farias,Brotas, Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",Pix,3
+206,2026-08-18,Paula Teles,Centro,Lauro de Freitas,Milkshake de Açaí,500ml,1,"R$ 23,90",Cartão de Crédito,2
+223,2026-09-05,Vitória Lopes,Pituba,Salvador,Açaí Tradicional,700ml,1,"R$ 25,90",Pix,5
+243,2026-07-23,Hugo Alves,Centro,Lauro de Freitas,Cupuaçu,500ml,1,"R$ 21,90",Cartão de Débito,4
+277,2026-08-19,Jéssica Andrade,Vilas do Atlântico,lauro de freitas,açaí com banana,500ml,1,"R$ 22,90",Pix,5
+184,2026-08-20,Gustavo Paim,Centro,Lauro de Freitas,Açaí Tradicional,300ml,1,"R$ 14,90",Cartão de Crédito,4
+242,2026-08-10,Gustavo Paim,Pituba,SALVADOR,Açaí Tradicional,300ml,2,"R$ 29,80",Pix,4
+310,19/09/2026,Wesley Prado,Ondina,salvador,açaí premium,300ml,2,"R$ 39,80",Dinheiro,5
+21,2026-09-15,Jéssica Andrade,Rio Vermelho,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Crédito,4
+244,2026-08-19,,Centro,Lauro de Freitas,Açaí Tradicional,700ml,1,"R$ 25,90",Pix,2
+273,2026-09-22,Rafael Cruz,Centro,lauro de freitas,Açaí Premium ,500ml,2,"R$ 53,80",Cartão de Débito,5
+279,08/08/2026,Wesley Prado,Ondina,Salvador,Açaí Tradicional,300ml,1,"R$ 14,90",Cartão de Crédito,4
+207,2026-07-27,Bruno Lima,Itapuã, Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Dinheiro,4
+189,2026-08-01,Hugo Alves,Brotas,Salvador,Açaí Tradicional,300ml,2,"R$ 29,80",Cartão de Crédito,5
+208,2026-09-25,Hugo Alves,Barra,Salvador,milkshake de açaí,500ml,2,"R$ 47,80",pix,5
+76,2026-07-16,Caio Barreto,Brotas,Salvador,Cupuaçu,300ml,1,"R$ 15,90",Cartão de Débito,3
+266,19/09/2026,Luana Silva,Imbuí,Salvador,Açaí  Tradicional,300ml,3,"R$ 44,70",Cartão de Crédito,5
+94,2026-07-23,Yara Gomes,Imbuí,SALVADOR,Acai com Banana,700ml,,"R$ 28,90",PIX,5
+101,03/08/2026,Caio Barreto,Ondina, Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",Cartão de Crédito,4
+246,22/08/2026,Iara Melo,Ondina,Salvador,Açaí Tradicional,300ml,2,"R$ 29,80",Cartão de Crédito,5
+81,2026-07-23,João Pedro,Brotas,Salvador,Açaí com Banana,700ml,2,"R$ 57,80",Cartão de Crédito,4
+111,2026-07-27,Sara Pinto,Barra,salvador,Açaí  Tradicional,500ml,2,"R$ 39,80",Pix,5
+164,2026-07-08,Enzo Moura,Brotas,Salvador,Açaí  Tradicional,700ml,1,"R$ 25,90",Pix,5
+231,2026-07-15,Nina Freitas,Ondina,Salvador,Açaí com Banana,500ml,2,"R$ 45,80",Pix,2
+32,29/09/2026,Gustavo Paim,Rio Vermelho,SALVADOR,Cupuaçu,500ml,1,"R$ 21,90",Cartão de Débito,1
+218,2026-07-01,Ian Vasconcelos,Barra,salvador,CUPUAÇU,500ml,2,"R$ 43,80",,3
+130,2026-07-25,Ian Vasconcelos,Barra,Salvador,Açaí Premium,500ml,3,"R$ 80,70",pix,5
+75,21/08/2026,João Pedro,Centro,Lauro de Freitas,Cupuaçu,300ml,2,"R$ 31,80",Pix,1
+221,16/09/2026,Marcos Brito,Ondina,Salvador,Açaí Tradicional,500ml,2,"R$ 39,80",Pix,4
+80,2026-08-09,Duda Farias,Barra,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Pix,5
+89,2026-08-29,Ian Vasconcelos,Centro,Lauro de Freitas,Açaí Tradicional,500ml,3,"R$ 59,70",Dinheiro,10
+41,2026-07-03,Yara Gomes,Ondina,Salvador,milkshake de açaí,500ml,3,"R$ 71,70",dinheiro,5
+259,24/08/2026,Sara Pinto,Pituba,Salvador,Cupuaçu,500ml,3,"R$ 65,70",Cartão de Crédito,3
+102,2026-09-30,Jéssica Andrade,Pituba, Salvador,CUPUAÇU,500ml,2,"R$ 43,80",Pix,3
+126,23/09/2026,Paula Teles,Itapuã,Salvador,Açaí Premium ,500ml,1,"R$ 26,90",pix,5
+59,19/07/2026,Iara Melo,Imbuí,Salvador,Açaí Tradicional,300ml,1,"R$ 14,90",Pix,5
+247,2026-07-22,Jéssica Andrade,Rio Vermelho,Salvador,Açaí Premium ,500ml,3,"R$ 80,70",Cartão de Crédito,
+117,2026-08-20,Tiago Matos,Barra,Salvador,Milkshake de Açaí,300ml,1,"R$ 17,90",Cartão de Crédito,3
+299,04/09/2026,Bruno Lima,Ipitanga,Lauro de Freitas,Milkshake de Açaí,700ml,1,"R$ 29,90",Cartão de Crédito,2
+3,26/07/2026,Gabi Nunes,Imbuí,Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",Pix,3
+43,2026-07-29,Nina Freitas,Pituba,Salvador,cupuaçu,500ml,1,"R$ 21,90",Cartão de Crédito,1
+40,2026-09-24,Yara Gomes,Itapuã,Salvador,açaí premium,300ml,1,"R$ 19,90",Pix,2
+98,2026-07-07,João Pedro,Rio Vermelho,Salvador,Açaí com Banana,500ml,1,"R$ 22,90",Pix,4
+85,2026-07-19,Carla Dias,Centro,Lauro de Freitas,Açaí Tradicional,700ml,1,"R$ 25,90",Crédito,1
+173,2026-07-11,Fabi Correia,Imbuí, Salvador,Açaí com Banana,500ml,2,"R$ 45,80",Dinheiro,4
+68,22/08/2026,Helô Queiroz,Barra,Salvador,Açaí com Banana,700ml,4,"R$ 115,60",dinheiro,4
+69,2026-08-30,Marcos Brito,Itapuã,Salvador,Milkshake de Açaí,300ml,1,"R$ 17,90",PIX,5
+230,2026-09-20,Bruno Lima,Ondina,Salvador,Açaí Tradicional,500ml,2,"R$ 39,80",Cartão de Crédito,3
+181,2026-07-11,Carla Dias,Pituba,SALVADOR,Acai com Banana,300ml,1,"R$ 16,90",Dinheiro,5
+48,06/07/2026,João Pedro,Imbuí,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Cartão de Crédito,5
+302,26/08/2026,Sara Pinto,Imbuí,Salvador,Açaí Tradicional,700ml,3,"R$ 77,70",Cartão de Débito,4
+77,2026-08-12,Sara Pinto,Vilas do Atlântico,Lauro de freitas,Milkshake de Açaí,500ml,2,"R$ 47,80",Pix,5
+13,06/09/2026,Bruno Lima,Imbuí,Salvador,Cupuaçu,500ml,2,"R$ 43,80",debito,4
+202,16/07/2026,Luana Silva,Centro,lauro de freitas,Açaí Tradicional,700ml,2,"R$ 51,80",Crédito,4
+238,29/08/2026,Felipe Costa,Rio Vermelho,Salvador,Açaí Tradicional,300ml,1,"R$ 14,90",PIX,3
+209,2026-09-01,Rafael Cruz,Barra,Salvador,Açaí com Banana,500ml,1,"R$ 22,90",PIX,5
+147,2026-07-18,Gabi Nunes,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,1,"R$ 14,90",Cartão de Crédito,5
+53,2026-08-29,Kaique Reis,Brotas,Salvador,Cupuaçu,300ml,1,"R$ 15,90",Pix,4
+196,2026-07-08,Eduarda Rocha,Rio Vermelho,salvador,cupuaçu,300ml,3,"R$ 47,70",Pix,1
+92,2026-08-01,Rafael Cruz,Itapuã,Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",PIX,5
+171,2026-07-22,Tiago Matos,Rio Vermelho,Salvador ,Acai com Banana,500ml,1,"R$ 22,90",Cartão de Crédito,5
+225,2026-07-06,Kaique Reis,Barra, Salvador,acai tradicional,500ml,1,"R$ 19,90",Pix,4
+25,28/07/2026,Caio Barreto,Imbuí,Salvador,Milkshake de Açaí,300ml,1,"R$ 17,90",Pix,5
+285,11/08/2026,Hugo Alves,Pituba,Salvador,Acai com Banana,700ml,2,"R$ 57,80",pix,5
+113,06/08/2026,Duda Farias,Centro,Lauro de Freitas,Açaí Tradicional,300ml,3,"R$ 44,70",pix,4
+271,2026-08-04,Enzo Moura,Itapuã,salvador,Acai com Banana,500ml,3,"R$ 68,70",debito,1
+284,2026-07-22,Wesley Prado,Vilas do Atlântico,Lauro de Freitas,açaí premium,300ml,1,"R$ 19,90",Crédito,4
+52,2026-09-01,Paula Teles,Barra,Salvador ,açaí com banana,500ml,2,"R$ 45,80",Cartão de Crédito,5
+192,2026-08-07,Yara Gomes,Itapuã,Salvador,Açaí Tradicional,700ml,1,"R$ 25,90",Pix,4
+121,2026-07-25,Ana Souza,Ipitanga,lauro de freitas,açaí com banana,300ml,2,"R$ 33,80",Pix,5
+178,2026-09-16,Luana Silva,Ondina, Salvador,Açaí com Banana,500ml,1,"R$ 22,90",Pix,5
+150,2026-07-23,Gabi Nunes,Ipitanga,Lauro de Freitas,CUPUAÇU,500ml,2,"R$ 43,80",Pix,3
+63,14/08/2026,João Pedro,Brotas,Salvador,Açaí Premium,500ml,1,"R$ 26,90",dinheiro,5
+46,30/08/2026,Paula Teles,Barra,Salvador,Açaí Premium ,300ml,1,"R$ 19,90",PIX,4
+2,02/09/2026,Sara Pinto,Itapuã,Salvador,Cupuaçu,500ml,2,"R$ 43,80",Pix,5
+191,06/09/2026,Gustavo Paim,Vilas do Atlântico,Lauro de freitas,milkshake de açaí,300ml,1,"R$ 17,90",Pix,5
+212,2026-08-03,Jéssica Andrade,Barra, Salvador,Açaí com Banana,300ml,2,"R$ 33,80",Cartão de Débito,5
+180,2026-07-05,Nina Freitas,Rio Vermelho,Salvador,Açaí Tradicional,700ml,1,"R$ 25,90",Pix,
+274,28/09/2026,Kaique Reis,Imbuí,Salvador,Milkshake de Açaí,300ml,1,"R$ 17,90",Pix,5
+138,06/09/2026,Ian Vasconcelos,Pituba,Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",Pix,4
+45,16/07/2026,,Ondina,Salvador,Acai com Banana,500ml,1,"R$ 22,90",debito,5
+198,18/08/2026,Duda Farias,Rio Vermelho, Salvador,Açaí Tradicional,500ml,4,"R$ 79,60",Cartão de Crédito,2
+165,2026-08-14,,Itapuã,Salvador,CUPUAÇU,500ml,1,"R$ 21,90",Pix,3
+159,04/07/2026,Enzo Moura,Itapuã,Salvador,Açaí Tradicional,700ml,1,"R$ 25,90",Cartão de Crédito,5
+308,20/08/2026,Diego Santos,Barra,Salvador,Açaí Premium,700ml,2,"R$ 67,80",Cartão de Crédito,5
+289,2026-09-20,Nina Freitas,Ipitanga,Lauro de Freitas,Açaí com Banana,700ml,3,"R$ 86,70",Cartão de Crédito,4
+132,2026-08-30,Diego Santos,Rio Vermelho,Salvador,milkshake de açaí,500ml,-2,"R$ 23,90",Cartão de Crédito,5
+286,12/07/2026,Tiago Matos,Ipitanga,Lauro de Freitas,AÇAÍ TRADICIONAL,300ml,1,"R$ 14,90",Cartão de Crédito,5
+37,2026-08-28,Bruno Lima,Brotas,Salvador,Açaí Tradicional,700ml,3,"R$ 77,70",Pix,3
+54,2026-09-02,Vitória Lopes,Centro,lauro de freitas,Açaí com Banana,500ml,3,"R$ 68,70",Cartão de Crédito,2
+86,02/07/2026,Duda Farias,Brotas,salvador,Açaí Tradicional,300ml,1,"R$ 14,90",Cartão de Débito,5
+245,2026-09-14,Ana Souza,Vilas do Atlântico,Lauro de freitas,Açaí com Banana,700ml,2,"R$ 57,80",Pix,2
+103,05/08/2026,Tiago Matos,Vilas do Atlântico,Lauro de freitas,Acai com Banana,500ml,1,"R$ 22,90",PIX,5
+203,2026-09-04,Carla Dias,Pituba,Salvador,Milkshake de Açaí,500ml,3,"R$ 71,70",Dinheiro,5
+27,2026-07-04,Carla Dias,Pituba,Salvador ,Milkshake de Açaí,500ml,2,"R$ 47,80",Cartão de Crédito,3
+270,02/09/2026,Bruno Lima,Ondina,Salvador,Açaí Tradicional,300ml,1,"R$ 14,90",PIX,3
+10,2026-09-25,Gustavo Paim,Ondina,Salvador,Acai com Banana,300ml,2,"R$ 33,80",pix,2
+99,2026-07-31,Bruno Lima,Centro,Lauro de Freitas,acai tradicional,500ml,1,"R$ 19,90",Pix,3
+48,06/07/2026,João Pedro,Imbuí,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Cartão de Crédito,5
+293,2026-09-23,Kaique Reis,Centro,Lauro de Freitas,milkshake de açaí,700ml,1,"R$ 29,90",Pix,3
+128,26/07/2026,Sara Pinto,Imbuí,Salvador,Acai com Banana,500ml,2,"R$ 45,80",Cartão de Débito,5
+255,2026-09-16,Fabi Correia,Rio Vermelho,Salvador,Açaí Premium,500ml,1,"R$ 26,90",Pix,4
+42,2026-08-23,Diego Santos,Vilas do Atlântico,Lauro de freitas,Açaí Premium,500ml,1,"R$ 26,90",Pix,2
+58,2026-08-03,Gabi Nunes,Imbuí,Salvador,Açaí  Tradicional,500ml,0,"R$ 39,80",PIX,3
+119,2026-08-03,Marcos Brito,Ipitanga,lauro de freitas,Açaí Premium,300ml,2,"R$ 39,80",pix,5
+153,2026-08-21,Paula Teles,Vilas do Atlântico,Lauro de Freitas,cupuaçu,300ml,1,"R$ 15,90",Pix,2
+60,2026-08-19,Yara Gomes,Centro,Lauro de Freitas,acai tradicional,700ml,1,"R$ 25,90",Crédito,2
+9,2026-07-14,Bruno Lima,Barra,salvador,Açaí com Banana,500ml,1,"R$ 22,90",debito,5
+274,28/09/2026,Kaique Reis,Imbuí,Salvador,Milkshake de Açaí,300ml,1,"R$ 17,90",Pix,5
+131,31/08/2026,Otávio Ramos,Barra,Salvador,Açaí com Banana,300ml,1,"R$ 16,90",Cartão de Crédito,3
+254,2026-07-14,Luana Silva,Barra,Salvador,Açaí com Banana,300ml,1,"R$ 16,90",Dinheiro,5
+15,18/08/2026,Gustavo Paim,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,700ml,2,"R$ 51,80",Cartão de Débito,2
+142,2026-09-01,Otávio Ramos,Ipitanga,Lauro de Freitas,Açaí Premium,500ml,2,"R$ 53,80",Dinheiro,4
+193,26/08/2026,Caio Barreto,Brotas,Salvador,Acai com Banana,300ml,3,"R$ 50,70",Crédito,4
+283,02/08/2026,Ana Souza,Ondina, Salvador,Açaí com Banana,300ml,1,"R$ 16,90",Cartão de Crédito,3
+167,2026-08-04,Carla Dias,Vilas do Atlântico,Lauro de freitas,AÇAÍ TRADICIONAL,500ml,3,"R$ 59,70",Cartão de Débito,4
+79,11/08/2026,Caio Barreto,Imbuí,Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",Cartão de Crédito,5
+82,2026-07-26,Rafael Cruz,Itapuã,Salvador,Milkshake de Açaí,300ml,1,"R$ 17,90",pix,2
+114,2026-07-12,Ana Souza,Itapuã,Salvador,Açaí Tradicional,300ml,1,"R$ 14,90",Cartão de Débito,5
+194,2026-09-20,Gustavo Paim,Ipitanga,Lauro de Freitas,acai tradicional,500ml,2,"R$ 39,80",,
+70,2026-09-12,Caio Barreto,Barra,Salvador,Açaí Tradicional,500ml,2,"R$ 39,80",Cartão de Débito,4
+241,29/07/2026,Gustavo Paim,Ondina,Salvador,Açaí Premium,700ml,2,"R$ 67,80",Cartão de Crédito,4
+232,19/07/2026,Hugo Alves,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,700ml,1,"R$ 25,90",Cartão de Débito,1
+1,02/08/2026,Eduarda Rocha,Brotas,Salvador,Açaí Tradicional,700ml,1,"R$ 25,90",cartao credito,4
+107,23/08/2026,Hugo Alves,Ondina,Salvador,açaí com banana,500ml,1,"R$ 22,90",debito,4
+143,2026-08-21,Caio Barreto,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,3,"R$ 44,70",Cartão de Crédito,3
+263,07/08/2026,,Brotas,salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",Pix,2
+129,2026-07-19,Hugo Alves,Pituba,Salvador,Açaí com Banana,300ml,1,"R$ 16,90",Cartão de Crédito,1
+106,15/09/2026,Jéssica Andrade,Brotas,Salvador,Açaí Premium,500ml,1,"R$ 26,90",Pix,2
+67,2026-08-07,Gabi Nunes,Centro,Lauro de Freitas,Açaí Premium ,700ml,1,"R$ 33,90",Pix,2
+260,2026-07-08,Diego Santos,Pituba,Salvador,Milkshake de Açaí,500ml,1,"R$ 23,90",Dinheiro,5
+47,2026-07-18,,Imbuí,Salvador ,açaí com banana,500ml,1,"R$ 22,90",Pix,4
+169,2026-08-28,Duda Farias,Imbuí,Salvador,Açaí  Tradicional,300ml,3,"R$ 44,70",Pix,4
+112,2026-08-02,Vitória Lopes,Itapuã,Salvador,Cupuaçu,500ml,1,"R$ 21,90",Cartão de Débito,
+298,2026-09-21,Hugo Alves,Barra, Salvador,Açaí Tradicional,500ml,1,"R$ 19,90",pix,3
+269,27/08/2026,Ana Souza,Vilas do Atlântico,Lauro de freitas,CUPUAÇU,700ml,1,"R$ 27,90",pix,2
+161,01/08/2026,Helô Queiroz,Centro,Lauro de Freitas,Açaí Premium,700ml,1,"R$ 33,90",Cartão de Crédito,
