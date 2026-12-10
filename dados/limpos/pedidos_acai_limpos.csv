@@ -1,0 +1,305 @@
+id_pedido,data_pedido,cliente,bairro,cidade,produto,tamanho,quantidade,valor_total,forma_pagamento,avaliacao
+34,2026-09-26,Caio Barreto,Centro,Lauro de Freitas,Açaí Tradicional,500ml,1,19.9,Pix,4
+134,2026-09-01,Iara Melo,Ipitanga,Lauro de Freitas,Cupuaçu,300ml,3,47.7,Pix,2
+189,2026-08-01,Hugo Alves,Brotas,Salvador,Açaí Tradicional,300ml,2,29.8,Cartão de Crédito,5
+30,2026-07-18,João Pedro,Vilas do Atlântico,Lauro de Freitas,Açaí com Banana,700ml,1,28.9,Pix,4
+151,2026-09-12,Kaique Reis,Pituba,Salvador,Açaí Premium,500ml,1,26.9,Cartão de Crédito,5
+268,2026-07-23,Nina Freitas,Centro,Lauro de Freitas,Açaí com Banana,500ml,4,91.6,Pix,5
+140,2026-08-11,Eduarda Rocha,Brotas,Salvador,Cupuaçu,500ml,2,43.8,Cartão de Crédito,4
+45,2026-07-16,Não informado,Ondina,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Débito,5
+56,2026-08-31,Otávio Ramos,Itapuã,Salvador,Açaí Tradicional,700ml,1,25.9,Cartão de Débito,5
+295,2026-09-09,Duda Farias,Pituba,Salvador,Açaí Tradicional,300ml,1,14.9,Cartão de Crédito,4
+5,2026-08-30,Duda Farias,Rio Vermelho,Salvador,Açaí Tradicional,700ml,1,25.9,Dinheiro,5
+38,2026-08-07,João Pedro,Rio Vermelho,Salvador,Cupuaçu,300ml,1,15.9,Pix,3
+307,2026-08-30,Helô Queiroz,Ipitanga,Lauro de Freitas,Açaí Tradicional,700ml,2,51.8,Pix,2
+253,2026-07-26,Jéssica Andrade,Imbuí,Salvador,Açaí Premium,500ml,2,53.8,Dinheiro,4
+106,2026-09-15,Jéssica Andrade,Brotas,Salvador,Açaí Premium,500ml,1,26.9,Pix,2
+19,2026-07-31,Tiago Matos,Itapuã,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,1
+62,2026-08-07,Hugo Alves,Imbuí,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Crédito,5
+51,2026-07-25,Bruno Lima,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,500ml,3,59.7,Pix,4
+11,2026-07-12,Paula Teles,Ipitanga,Lauro de Freitas,Açaí Tradicional,700ml,2,51.8,Dinheiro,3
+195,2026-07-15,Fabi Correia,Rio Vermelho,Salvador,Cupuaçu,500ml,1,21.9,Pix,3
+236,2026-07-03,Iara Melo,Barra,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,5
+14,2026-09-28,Paula Teles,Itapuã,Salvador,Açaí com Banana,500ml,2,45.8,Pix,5
+152,2026-09-29,Wesley Prado,Ipitanga,Lauro de Freitas,Milkshake de Açaí,500ml,1,23.9,Pix,4
+228,2026-07-21,Hugo Alves,Ipitanga,Lauro de Freitas,Açaí Tradicional,300ml,1,14.9,Cartão de Crédito,3
+137,2026-08-16,Otávio Ramos,Brotas,Salvador,Cupuaçu,500ml,2,43.8,Cartão de Débito,2
+120,2026-08-08,Ana Souza,Rio Vermelho,Salvador,Açaí Tradicional,500ml,3,59.7,Dinheiro,5
+31,2026-08-07,Enzo Moura,Itapuã,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Crédito,4
+211,2026-07-31,Eduarda Rocha,Barra,Salvador,Açaí com Banana,500ml,4,91.6,Cartão de Débito,
+49,2026-07-05,Felipe Costa,Ondina,Salvador,Açaí Tradicional,300ml,1,14.9,Cartão de Crédito,4
+33,2026-08-01,João Pedro,Itapuã,Salvador,Açaí Premium,300ml,2,39.8,Pix,4
+84,2026-07-11,Wesley Prado,Ondina,Salvador,Cupuaçu,500ml,2,43.8,Pix,4
+73,2026-08-28,Jéssica Andrade,Centro,Lauro de Freitas,Açaí Tradicional,300ml,1,14.9,Cartão de Crédito,1
+213,2026-09-30,Duda Farias,Brotas,Salvador,Açaí Premium,300ml,1,19.9,Dinheiro,5
+17,2026-09-11,Wesley Prado,Rio Vermelho,Salvador,Açaí Premium,500ml,1,26.9,Cartão de Crédito,5
+72,2026-09-03,Nina Freitas,Centro,Lauro de Freitas,Cupuaçu,500ml,2,43.8,Cartão de Crédito,4
+115,2026-08-23,Ana Souza,Centro,Lauro de Freitas,Cupuaçu,500ml,3,65.7,Pix,2
+224,2026-09-07,Luana Silva,Ondina,Salvador,Milkshake de Açaí,500ml,2,47.8,Cartão de Crédito,4
+174,2026-09-11,Vitória Lopes,Rio Vermelho,Salvador,Açaí com Banana,700ml,1,28.9,Cartão de Crédito,4
+64,2026-09-23,Ian Vasconcelos,Barra,Salvador,Milkshake de Açaí,300ml,1,17.9,Pix,5
+205,2026-08-22,Vitória Lopes,Rio Vermelho,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,4
+248,2026-07-04,Ian Vasconcelos,Itapuã,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Débito,4
+297,2026-08-08,Sara Pinto,Brotas,Salvador,Cupuaçu,300ml,1,15.9,Pix,3
+177,2026-07-21,Kaique Reis,Itapuã,Salvador,Milkshake de Açaí,500ml,4,95.6,Dinheiro,5
+96,2026-09-04,João Pedro,Centro,Lauro de Freitas,Açaí Premium,500ml,3,80.7,Cartão de Crédito,5
+265,2026-08-27,Carla Dias,Rio Vermelho,Salvador,Açaí Premium,500ml,1,26.9,Cartão de Crédito,3
+261,2026-07-01,Fabi Correia,Vilas do Atlântico,Lauro de Freitas,Milkshake de Açaí,500ml,2,47.8,Cartão de Crédito,2
+278,2026-08-25,Diego Santos,Pituba,Salvador,Açaí Tradicional,300ml,3,44.7,Pix,5
+29,2026-07-22,Ian Vasconcelos,Ondina,Salvador,Açaí com Banana,700ml,1,28.9,Cartão de Crédito,5
+88,2026-08-01,Ian Vasconcelos,Barra,Salvador,Milkshake de Açaí,500ml,1,23.9,Cartão de Crédito,5
+183,2026-09-12,Helô Queiroz,Rio Vermelho,Salvador,Cupuaçu,300ml,1,15.9,Pix,2
+305,2026-09-03,João Pedro,Centro,Lauro de Freitas,Açaí Premium,500ml,1,26.9,Cartão de Débito,4
+235,2026-09-21,Wesley Prado,Barra,Salvador,Milkshake de Açaí,700ml,1,29.9,Dinheiro,4
+237,2026-08-11,Hugo Alves,Rio Vermelho,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,2
+257,2026-07-28,Bruno Lima,Ondina,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Crédito,4
+108,2026-08-10,Carla Dias,Imbuí,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Crédito,5
+217,2026-08-17,Bruno Lima,Vilas do Atlântico,Lauro de Freitas,Cupuaçu,700ml,1,27.9,Cartão de Débito,4
+136,2026-09-16,Hugo Alves,Ipitanga,Lauro de Freitas,Milkshake de Açaí,300ml,1,17.9,Pix,5
+162,2026-08-13,Paula Teles,Vilas do Atlântico,Lauro de Freitas,Milkshake de Açaí,500ml,2,47.8,Pix,5
+262,2026-09-01,Luana Silva,Itapuã,Salvador,Açaí com Banana,700ml,1,28.9,Pix,5
+110,2026-09-30,Otávio Ramos,Centro,Lauro de Freitas,Açaí Premium,700ml,1,33.9,Pix,4
+309,2026-09-21,Vitória Lopes,Rio Vermelho,Salvador,Milkshake de Açaí,700ml,1,29.9,Cartão de Débito,3
+251,2026-07-27,Kaique Reis,Barra,Salvador,Açaí com Banana,500ml,4,91.6,Cartão de Crédito,5
+78,2026-08-07,Eduarda Rocha,Imbuí,Salvador,Milkshake de Açaí,700ml,1,29.9,Cartão de Débito,4
+220,2026-09-23,Enzo Moura,Ipitanga,Lauro de Freitas,Milkshake de Açaí,500ml,1,23.9,Cartão de Crédito,5
+83,2026-09-02,Gabi Nunes,Barra,Salvador,Milkshake de Açaí,300ml,1,17.9,Pix,4
+283,2026-08-02,Ana Souza,Ondina,Salvador,Açaí com Banana,300ml,1,16.9,Cartão de Crédito,3
+74,2026-07-22,Ana Souza,Centro,Lauro de Freitas,Açaí Premium,500ml,1,26.9,Não informado,5
+160,2026-09-07,Yara Gomes,Centro,Lauro de Freitas,Açaí com Banana,500ml,2,45.8,Pix,4
+276,2026-07-15,Hugo Alves,Brotas,Salvador,Açaí Premium,500ml,2,53.8,Pix,5
+170,2026-07-24,João Pedro,Barra,Salvador,Milkshake de Açaí,300ml,1,17.9,Cartão de Crédito,
+71,2026-08-29,Tiago Matos,Barra,Salvador,Açaí Tradicional,500ml,2,39.8,Cartão de Débito,4
+154,2026-07-06,Luana Silva,Imbuí,Salvador,Açaí Tradicional,300ml,1,14.9,Dinheiro,5
+163,2026-08-08,Vitória Lopes,Pituba,Salvador,Açaí com Banana,700ml,1,28.9,Cartão de Crédito,3
+229,2026-07-18,Fabi Correia,Brotas,Salvador,Açaí com Banana,700ml,1,28.9,Pix,4
+182,2026-08-24,Marcos Brito,Pituba,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,5
+282,2026-09-10,Bruno Lima,Ondina,Salvador,Milkshake de Açaí,500ml,3,71.7,Cartão de Crédito,4
+36,2026-09-28,João Pedro,Pituba,Salvador,Açaí Tradicional,300ml,1,14.9,Cartão de Débito,3
+200,2026-09-11,Gabi Nunes,Imbuí,Salvador,Cupuaçu,500ml,2,43.8,Pix,3
+187,2026-07-11,Ana Souza,Rio Vermelho,Salvador,Açaí com Banana,300ml,4,67.6,Dinheiro,1
+24,2026-07-08,Tiago Matos,Ondina,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Débito,4
+146,2026-08-22,Luana Silva,Barra,Salvador,Milkshake de Açaí,700ml,3,89.7,Cartão de Crédito,4
+304,2026-08-20,Nina Freitas,Rio Vermelho,Salvador,Açaí Premium,300ml,3,59.7,Cartão de Crédito,4
+125,2026-08-25,Wesley Prado,Rio Vermelho,Salvador,Açaí Tradicional,300ml,1,14.9,Pix,4
+306,2026-09-04,Tiago Matos,Pituba,Salvador,Açaí Tradicional,500ml,3,59.7,Pix,4
+18,2026-07-25,Eduarda Rocha,Ondina,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Débito,2
+166,2026-09-03,Eduarda Rocha,Ondina,Salvador,Açaí Tradicional,700ml,1,25.9,Pix,5
+145,2026-09-01,Marcos Brito,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,1,14.9,Pix,5
+7,2026-07-04,Não informado,Pituba,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Débito,1
+4,2026-07-11,Rafael Cruz,Vilas do Atlântico,Lauro de Freitas,Cupuaçu,700ml,1,27.9,Cartão de Crédito,1
+272,2026-07-07,Diego Santos,Imbuí,Salvador,Cupuaçu,500ml,4,87.6,Cartão de Crédito,2
+287,2026-07-28,Bruno Lima,Ondina,Salvador,Açaí Tradicional,500ml,2,39.8,Pix,5
+8,2026-07-22,Duda Farias,Brotas,Salvador,Açaí Tradicional,700ml,2,51.8,Cartão de Débito,1
+144,2026-08-17,Ian Vasconcelos,Barra,Salvador,Açaí Premium,500ml,1,26.9,Cartão de Crédito,5
+26,2026-08-27,Rafael Cruz,Rio Vermelho,Salvador,Cupuaçu,500ml,1,21.9,Pix,4
+239,2026-09-22,Kaique Reis,Centro,Lauro de Freitas,Milkshake de Açaí,500ml,1,23.9,Cartão de Crédito,4
+179,2026-09-21,Helô Queiroz,Brotas,Salvador,Açaí Tradicional,500ml,1,19.9,Dinheiro,5
+250,2026-09-21,Gustavo Paim,Brotas,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Crédito,5
+215,2026-09-24,Ian Vasconcelos,Vilas do Atlântico,Lauro de Freitas,Açaí Premium,500ml,3,80.7,Cartão de Crédito,4
+301,2026-09-22,Ana Souza,Brotas,Salvador,Açaí Tradicional,300ml,3,44.7,Cartão de Crédito,4
+210,2026-08-11,Caio Barreto,Imbuí,Salvador,Açaí Tradicional,300ml,2,29.8,Cartão de Crédito,5
+172,2026-08-03,Tiago Matos,Pituba,Salvador,Açaí com Banana,700ml,1,28.9,Cartão de Crédito,4
+219,2026-09-23,Diego Santos,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,3,44.7,Cartão de Crédito,3
+148,2026-07-26,Eduarda Rocha,Ondina,Salvador,Cupuaçu,500ml,1,21.9,Pix,4
+201,2026-09-27,Wesley Prado,Vilas do Atlântico,Lauro de Freitas,Açaí com Banana,700ml,2,57.8,Pix,
+104,2026-09-21,Eduarda Rocha,Pituba,Salvador,Açaí com Banana,500ml,4,91.6,Pix,5
+123,2026-08-08,Fabi Correia,Imbuí,Salvador,Cupuaçu,300ml,1,15.9,Cartão de Crédito,1
+176,2026-08-16,Hugo Alves,Barra,Salvador,Açaí Premium,700ml,1,33.9,Pix,5
+292,2026-07-14,Vitória Lopes,Brotas,Salvador,Açaí com Banana,500ml,4,91.6,Cartão de Crédito,5
+57,2026-09-15,Wesley Prado,Ipitanga,Lauro de Freitas,Açaí com Banana,500ml,1,22.9,Cartão de Crédito,4
+267,2026-08-08,Rafael Cruz,Rio Vermelho,Salvador,Milkshake de Açaí,500ml,1,23.9,Cartão de Débito,3
+290,2026-07-12,Fabi Correia,Ondina,Salvador,Milkshake de Açaí,500ml,1,23.9,Pix,
+87,2026-08-23,Felipe Costa,Itapuã,Salvador,Milkshake de Açaí,500ml,3,71.7,Cartão de Crédito,4
+155,2026-07-28,Iara Melo,Ondina,Salvador,Milkshake de Açaí,500ml,2,47.8,Dinheiro,5
+90,2026-08-03,Otávio Ramos,Ondina,Salvador,Cupuaçu,300ml,3,47.7,Cartão de Crédito,4
+264,2026-08-18,Otávio Ramos,Pituba,Salvador,Açaí com Banana,300ml,3,50.7,Pix,2
+97,2026-09-14,Carla Dias,Imbuí,Salvador,Cupuaçu,700ml,1,27.9,Cartão de Crédito,2
+105,2026-09-03,Otávio Ramos,Itapuã,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Débito,5
+233,2026-09-26,Fabi Correia,Itapuã,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Crédito,3
+135,2026-09-25,Gustavo Paim,Ipitanga,Lauro de Freitas,Açaí Tradicional,500ml,1,19.9,Cartão de Débito,4
+291,2026-07-13,Luana Silva,Pituba,Salvador,Açaí Tradicional,500ml,1,19.9,Dinheiro,4
+50,2026-07-07,Hugo Alves,Ondina,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Crédito,3
+35,2026-07-05,Luana Silva,Brotas,Salvador,Açaí com Banana,500ml,1,22.9,Pix,2
+256,2026-08-31,João Pedro,Ondina,Salvador,Açaí com Banana,500ml,1,22.9,Pix,3
+149,2026-08-01,Helô Queiroz,Imbuí,Salvador,Açaí Tradicional,300ml,2,29.8,Pix,5
+260,2026-07-08,Diego Santos,Pituba,Salvador,Milkshake de Açaí,500ml,1,23.9,Dinheiro,5
+44,2026-09-13,Gabi Nunes,Brotas,Salvador,Milkshake de Açaí,700ml,1,29.9,Cartão de Crédito,5
+116,2026-09-08,Vitória Lopes,Pituba,Salvador,Açaí Tradicional,300ml,2,29.8,Cartão de Crédito,5
+12,2026-08-02,Luana Silva,Ondina,Salvador,Cupuaçu,500ml,2,43.8,Pix,2
+158,2026-08-31,Nina Freitas,Imbuí,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Débito,3
+294,2026-07-11,Paula Teles,Ondina,Salvador,Açaí Premium,300ml,2,39.8,Pix,4
+109,2026-07-08,Jéssica Andrade,Barra,Salvador,Açaí Premium,300ml,1,19.9,Cartão de Crédito,1
+280,2026-08-04,Felipe Costa,Barra,Salvador,Cupuaçu,500ml,1,21.9,Pix,3
+91,2026-08-17,Marcos Brito,Barra,Salvador,Cupuaçu,700ml,2,55.8,Cartão de Débito,3
+28,2026-08-01,Marcos Brito,Itapuã,Salvador,Açaí Tradicional,700ml,1,25.9,Pix,4
+22,2026-08-15,Carla Dias,Imbuí,Salvador,Açaí com Banana,700ml,1,28.9,Cartão de Crédito,5
+273,2026-09-22,Rafael Cruz,Centro,Lauro de Freitas,Açaí Premium,500ml,2,53.8,Cartão de Débito,5
+55,2026-08-05,João Pedro,Ipitanga,Lauro de Freitas,Açaí Tradicional,500ml,1,19.9,Cartão de Crédito,5
+197,2026-08-23,Caio Barreto,Centro,Lauro de Freitas,Açaí com Banana,700ml,2,57.8,Pix,5
+296,2026-08-06,Yara Gomes,Itapuã,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Crédito,4
+100,2026-08-11,Bruno Lima,Pituba,Salvador,Milkshake de Açaí,700ml,1,29.9,Cartão de Crédito,5
+122,2026-08-04,Fabi Correia,Brotas,Salvador,Açaí com Banana,700ml,1,28.9,Pix,5
+227,2026-08-08,Wesley Prado,Centro,Lauro de Freitas,Açaí Tradicional,300ml,2,29.8,Cartão de Crédito,5
+190,2026-07-22,Helô Queiroz,Imbuí,Salvador,Cupuaçu,500ml,1,21.9,Cartão de Crédito,4
+61,2026-09-03,Diego Santos,Pituba,Salvador,Açaí com Banana,300ml,2,33.8,Dinheiro,2
+214,2026-08-07,Jéssica Andrade,Ondina,Salvador,Açaí Premium,500ml,1,26.9,Pix,5
+281,2026-07-08,João Pedro,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,1,14.9,Cartão de Débito,4
+240,2026-07-29,Duda Farias,Vilas do Atlântico,Lauro de Freitas,Milkshake de Açaí,300ml,1,17.9,Cartão de Crédito,2
+157,2026-08-11,Eduarda Rocha,Ondina,Salvador,Cupuaçu,300ml,2,31.8,Pix,2
+252,2026-08-23,João Pedro,Itapuã,Salvador,Açaí com Banana,500ml,1,22.9,Dinheiro,5
+288,2026-09-06,Hugo Alves,Ondina,Salvador,Açaí Tradicional,300ml,1,14.9,Pix,3
+168,2026-07-23,Caio Barreto,Ondina,Salvador,Milkshake de Açaí,500ml,1,23.9,Pix,4
+300,2026-08-14,Iara Melo,Rio Vermelho,Salvador,Açaí com Banana,500ml,2,45.8,Cartão de Crédito,3
+16,2026-09-09,Kaique Reis,Centro,Lauro de Freitas,Cupuaçu,500ml,1,21.9,Cartão de Crédito,3
+23,2026-09-28,Jéssica Andrade,Itapuã,Salvador,Açaí Premium,500ml,1,26.9,Pix,4
+188,2026-09-23,Jéssica Andrade,Itapuã,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,4
+258,2026-08-14,Eduarda Rocha,Itapuã,Salvador,Açaí Tradicional,500ml,2,39.8,Cartão de Crédito,5
+204,2026-07-26,Vitória Lopes,Brotas,Salvador,Milkshake de Açaí,300ml,1,17.9,Cartão de Crédito,5
+199,2026-08-14,Ian Vasconcelos,Ipitanga,Lauro de Freitas,Açaí Premium,700ml,1,33.9,Pix,5
+156,2026-09-17,Felipe Costa,Pituba,Salvador,Açaí Premium,700ml,2,67.8,Cartão de Crédito,5
+127,2026-07-09,Marcos Brito,Brotas,Salvador,Cupuaçu,500ml,1,21.9,Não informado,4
+133,2026-09-12,Kaique Reis,Imbuí,Salvador,Cupuaçu,700ml,2,55.8,Cartão de Crédito,1
+6,2026-07-08,Luana Silva,Ondina,Salvador,Milkshake de Açaí,500ml,1,23.9,Cartão de Crédito,5
+118,2026-08-24,Nina Freitas,Ondina,Salvador,Açaí Premium,500ml,1,26.9,Cartão de Débito,5
+275,2026-08-31,Iara Melo,Rio Vermelho,Salvador,Açaí Tradicional,700ml,4,103.6,Pix,4
+185,2026-07-18,Fabi Correia,Rio Vermelho,Salvador,Açaí com Banana,700ml,1,28.9,Dinheiro,4
+124,2026-09-01,Helô Queiroz,Brotas,Salvador,Açaí com Banana,500ml,1,22.9,Pix,4
+39,2026-07-11,Helô Queiroz,Centro,Lauro de Freitas,Milkshake de Açaí,500ml,1,23.9,Cartão de Crédito,5
+186,2026-07-24,Ana Souza,Pituba,Salvador,Milkshake de Açaí,700ml,1,29.9,Pix,5
+141,2026-09-26,Bruno Lima,Imbuí,Salvador,Milkshake de Açaí,300ml,2,35.8,Dinheiro,3
+20,2026-08-21,Marcos Brito,Centro,Lauro de Freitas,Cupuaçu,500ml,2,43.8,Cartão de Crédito,
+93,2026-08-29,Marcos Brito,Ipitanga,Lauro de Freitas,Açaí com Banana,500ml,2,45.8,Dinheiro,4
+226,2026-08-10,Ana Souza,Pituba,Salvador,Açaí com Banana,700ml,1,28.9,Cartão de Débito,3
+66,2026-07-23,Gabi Nunes,Brotas,Salvador,Açaí Premium,500ml,2,53.8,Cartão de Débito,2
+222,2026-07-30,Ana Souza,Pituba,Salvador,Açaí Tradicional,700ml,1,25.9,Pix,5
+139,2026-08-24,Fabi Correia,Brotas,Salvador,Açaí Tradicional,300ml,1,14.9,Cartão de Débito,5
+95,2026-09-01,João Pedro,Itapuã,Salvador,Milkshake de Açaí,700ml,3,89.7,Dinheiro,5
+65,2026-08-25,Wesley Prado,Brotas,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Débito,5
+234,2026-07-26,Ian Vasconcelos,Pituba,Salvador,Milkshake de Açaí,500ml,1,23.9,Dinheiro,5
+249,2026-07-31,Duda Farias,Brotas,Salvador,Milkshake de Açaí,500ml,1,23.9,Pix,3
+206,2026-08-18,Paula Teles,Centro,Lauro de Freitas,Milkshake de Açaí,500ml,1,23.9,Cartão de Crédito,2
+223,2026-09-05,Vitória Lopes,Pituba,Salvador,Açaí Tradicional,700ml,1,25.9,Pix,5
+243,2026-07-23,Hugo Alves,Centro,Lauro de Freitas,Cupuaçu,500ml,1,21.9,Cartão de Débito,4
+277,2026-08-19,Jéssica Andrade,Vilas do Atlântico,Lauro de Freitas,Açaí com Banana,500ml,1,22.9,Pix,5
+184,2026-08-20,Gustavo Paim,Centro,Lauro de Freitas,Açaí Tradicional,300ml,1,14.9,Cartão de Crédito,4
+242,2026-08-10,Gustavo Paim,Pituba,Salvador,Açaí Tradicional,300ml,2,29.8,Pix,4
+310,2026-09-19,Wesley Prado,Ondina,Salvador,Açaí Premium,300ml,2,39.8,Dinheiro,5
+21,2026-09-15,Jéssica Andrade,Rio Vermelho,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Crédito,4
+244,2026-08-19,Não informado,Centro,Lauro de Freitas,Açaí Tradicional,700ml,1,25.9,Pix,2
+279,2026-08-08,Wesley Prado,Ondina,Salvador,Açaí Tradicional,300ml,1,14.9,Cartão de Crédito,4
+207,2026-07-27,Bruno Lima,Itapuã,Salvador,Açaí Tradicional,500ml,1,19.9,Dinheiro,4
+208,2026-09-25,Hugo Alves,Barra,Salvador,Milkshake de Açaí,500ml,2,47.8,Pix,5
+76,2026-07-16,Caio Barreto,Brotas,Salvador,Cupuaçu,300ml,1,15.9,Cartão de Débito,3
+266,2026-09-19,Luana Silva,Imbuí,Salvador,Açaí Tradicional,300ml,3,44.7,Cartão de Crédito,5
+101,2026-08-03,Caio Barreto,Ondina,Salvador,Milkshake de Açaí,500ml,1,23.9,Cartão de Crédito,4
+246,2026-08-22,Iara Melo,Ondina,Salvador,Açaí Tradicional,300ml,2,29.8,Cartão de Crédito,5
+81,2026-07-23,João Pedro,Brotas,Salvador,Açaí com Banana,700ml,2,57.8,Cartão de Crédito,4
+111,2026-07-27,Sara Pinto,Barra,Salvador,Açaí Tradicional,500ml,2,39.8,Pix,5
+164,2026-07-08,Enzo Moura,Brotas,Salvador,Açaí Tradicional,700ml,1,25.9,Pix,5
+231,2026-07-15,Nina Freitas,Ondina,Salvador,Açaí com Banana,500ml,2,45.8,Pix,2
+32,2026-09-29,Gustavo Paim,Rio Vermelho,Salvador,Cupuaçu,500ml,1,21.9,Cartão de Débito,1
+218,2026-07-01,Ian Vasconcelos,Barra,Salvador,Cupuaçu,500ml,2,43.8,Não informado,3
+130,2026-07-25,Ian Vasconcelos,Barra,Salvador,Açaí Premium,500ml,3,80.7,Pix,5
+75,2026-08-21,João Pedro,Centro,Lauro de Freitas,Cupuaçu,300ml,2,31.8,Pix,1
+221,2026-09-16,Marcos Brito,Ondina,Salvador,Açaí Tradicional,500ml,2,39.8,Pix,4
+80,2026-08-09,Duda Farias,Barra,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,5
+89,2026-08-29,Ian Vasconcelos,Centro,Lauro de Freitas,Açaí Tradicional,500ml,3,59.7,Dinheiro,
+41,2026-07-03,Yara Gomes,Ondina,Salvador,Milkshake de Açaí,500ml,3,71.7,Dinheiro,5
+259,2026-08-24,Sara Pinto,Pituba,Salvador,Cupuaçu,500ml,3,65.7,Cartão de Crédito,3
+102,2026-09-30,Jéssica Andrade,Pituba,Salvador,Cupuaçu,500ml,2,43.8,Pix,3
+126,2026-09-23,Paula Teles,Itapuã,Salvador,Açaí Premium,500ml,1,26.9,Pix,5
+59,2026-07-19,Iara Melo,Imbuí,Salvador,Açaí Tradicional,300ml,1,14.9,Pix,5
+247,2026-07-22,Jéssica Andrade,Rio Vermelho,Salvador,Açaí Premium,500ml,3,80.7,Cartão de Crédito,
+117,2026-08-20,Tiago Matos,Barra,Salvador,Milkshake de Açaí,300ml,1,17.9,Cartão de Crédito,3
+299,2026-09-04,Bruno Lima,Ipitanga,Lauro de Freitas,Milkshake de Açaí,700ml,1,29.9,Cartão de Crédito,2
+3,2026-07-26,Gabi Nunes,Imbuí,Salvador,Milkshake de Açaí,500ml,1,23.9,Pix,3
+43,2026-07-29,Nina Freitas,Pituba,Salvador,Cupuaçu,500ml,1,21.9,Cartão de Crédito,1
+40,2026-09-24,Yara Gomes,Itapuã,Salvador,Açaí Premium,300ml,1,19.9,Pix,2
+98,2026-07-07,João Pedro,Rio Vermelho,Salvador,Açaí com Banana,500ml,1,22.9,Pix,4
+85,2026-07-19,Carla Dias,Centro,Lauro de Freitas,Açaí Tradicional,700ml,1,25.9,Cartão de Crédito,1
+173,2026-07-11,Fabi Correia,Imbuí,Salvador,Açaí com Banana,500ml,2,45.8,Dinheiro,4
+68,2026-08-22,Helô Queiroz,Barra,Salvador,Açaí com Banana,700ml,4,115.6,Dinheiro,4
+69,2026-08-30,Marcos Brito,Itapuã,Salvador,Milkshake de Açaí,300ml,1,17.9,Pix,5
+230,2026-09-20,Bruno Lima,Ondina,Salvador,Açaí Tradicional,500ml,2,39.8,Cartão de Crédito,3
+181,2026-07-11,Carla Dias,Pituba,Salvador,Açaí com Banana,300ml,1,16.9,Dinheiro,5
+48,2026-07-06,João Pedro,Imbuí,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Crédito,5
+302,2026-08-26,Sara Pinto,Imbuí,Salvador,Açaí Tradicional,700ml,3,77.7,Cartão de Débito,4
+77,2026-08-12,Sara Pinto,Vilas do Atlântico,Lauro de Freitas,Milkshake de Açaí,500ml,2,47.8,Pix,5
+13,2026-09-06,Bruno Lima,Imbuí,Salvador,Cupuaçu,500ml,2,43.8,Cartão de Débito,4
+202,2026-07-16,Luana Silva,Centro,Lauro de Freitas,Açaí Tradicional,700ml,2,51.8,Cartão de Crédito,4
+238,2026-08-29,Felipe Costa,Rio Vermelho,Salvador,Açaí Tradicional,300ml,1,14.9,Pix,3
+209,2026-09-01,Rafael Cruz,Barra,Salvador,Açaí com Banana,500ml,1,22.9,Pix,5
+147,2026-07-18,Gabi Nunes,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,1,14.9,Cartão de Crédito,5
+53,2026-08-29,Kaique Reis,Brotas,Salvador,Cupuaçu,300ml,1,15.9,Pix,4
+196,2026-07-08,Eduarda Rocha,Rio Vermelho,Salvador,Cupuaçu,300ml,3,47.7,Pix,1
+92,2026-08-01,Rafael Cruz,Itapuã,Salvador,Milkshake de Açaí,500ml,1,23.9,Pix,5
+171,2026-07-22,Tiago Matos,Rio Vermelho,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Crédito,5
+225,2026-07-06,Kaique Reis,Barra,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,4
+25,2026-07-28,Caio Barreto,Imbuí,Salvador,Milkshake de Açaí,300ml,1,17.9,Pix,5
+285,2026-08-11,Hugo Alves,Pituba,Salvador,Açaí com Banana,700ml,2,57.8,Pix,5
+113,2026-08-06,Duda Farias,Centro,Lauro de Freitas,Açaí Tradicional,300ml,3,44.7,Pix,4
+271,2026-08-04,Enzo Moura,Itapuã,Salvador,Açaí com Banana,500ml,3,68.7,Cartão de Débito,1
+284,2026-07-22,Wesley Prado,Vilas do Atlântico,Lauro de Freitas,Açaí Premium,300ml,1,19.9,Cartão de Crédito,4
+52,2026-09-01,Paula Teles,Barra,Salvador,Açaí com Banana,500ml,2,45.8,Cartão de Crédito,5
+192,2026-08-07,Yara Gomes,Itapuã,Salvador,Açaí Tradicional,700ml,1,25.9,Pix,4
+121,2026-07-25,Ana Souza,Ipitanga,Lauro de Freitas,Açaí com Banana,300ml,2,33.8,Pix,5
+178,2026-09-16,Luana Silva,Ondina,Salvador,Açaí com Banana,500ml,1,22.9,Pix,5
+150,2026-07-23,Gabi Nunes,Ipitanga,Lauro de Freitas,Cupuaçu,500ml,2,43.8,Pix,3
+63,2026-08-14,João Pedro,Brotas,Salvador,Açaí Premium,500ml,1,26.9,Dinheiro,5
+46,2026-08-30,Paula Teles,Barra,Salvador,Açaí Premium,300ml,1,19.9,Pix,4
+2,2026-09-02,Sara Pinto,Itapuã,Salvador,Cupuaçu,500ml,2,43.8,Pix,5
+191,2026-09-06,Gustavo Paim,Vilas do Atlântico,Lauro de Freitas,Milkshake de Açaí,300ml,1,17.9,Pix,5
+212,2026-08-03,Jéssica Andrade,Barra,Salvador,Açaí com Banana,300ml,2,33.8,Cartão de Débito,5
+180,2026-07-05,Nina Freitas,Rio Vermelho,Salvador,Açaí Tradicional,700ml,1,25.9,Pix,
+274,2026-09-28,Kaique Reis,Imbuí,Salvador,Milkshake de Açaí,300ml,1,17.9,Pix,5
+138,2026-09-06,Ian Vasconcelos,Pituba,Salvador,Milkshake de Açaí,500ml,1,23.9,Pix,4
+198,2026-08-18,Duda Farias,Rio Vermelho,Salvador,Açaí Tradicional,500ml,4,79.6,Cartão de Crédito,2
+165,2026-08-14,Não informado,Itapuã,Salvador,Cupuaçu,500ml,1,21.9,Pix,3
+159,2026-07-04,Enzo Moura,Itapuã,Salvador,Açaí Tradicional,700ml,1,25.9,Cartão de Crédito,5
+308,2026-08-20,Diego Santos,Barra,Salvador,Açaí Premium,700ml,2,67.8,Cartão de Crédito,5
+289,2026-09-20,Nina Freitas,Ipitanga,Lauro de Freitas,Açaí com Banana,700ml,3,86.7,Cartão de Crédito,4
+286,2026-07-12,Tiago Matos,Ipitanga,Lauro de Freitas,Açaí Tradicional,300ml,1,14.9,Cartão de Crédito,5
+37,2026-08-28,Bruno Lima,Brotas,Salvador,Açaí Tradicional,700ml,3,77.7,Pix,3
+54,2026-09-02,Vitória Lopes,Centro,Lauro de Freitas,Açaí com Banana,500ml,3,68.7,Cartão de Crédito,2
+86,2026-07-02,Duda Farias,Brotas,Salvador,Açaí Tradicional,300ml,1,14.9,Cartão de Débito,5
+245,2026-09-14,Ana Souza,Vilas do Atlântico,Lauro de Freitas,Açaí com Banana,700ml,2,57.8,Pix,2
+103,2026-08-05,Tiago Matos,Vilas do Atlântico,Lauro de Freitas,Açaí com Banana,500ml,1,22.9,Pix,5
+203,2026-09-04,Carla Dias,Pituba,Salvador,Milkshake de Açaí,500ml,3,71.7,Dinheiro,5
+27,2026-07-04,Carla Dias,Pituba,Salvador,Milkshake de Açaí,500ml,2,47.8,Cartão de Crédito,3
+270,2026-09-02,Bruno Lima,Ondina,Salvador,Açaí Tradicional,300ml,1,14.9,Pix,3
+10,2026-09-25,Gustavo Paim,Ondina,Salvador,Açaí com Banana,300ml,2,33.8,Pix,2
+99,2026-07-31,Bruno Lima,Centro,Lauro de Freitas,Açaí Tradicional,500ml,1,19.9,Pix,3
+293,2026-09-23,Kaique Reis,Centro,Lauro de Freitas,Milkshake de Açaí,700ml,1,29.9,Pix,3
+128,2026-07-26,Sara Pinto,Imbuí,Salvador,Açaí com Banana,500ml,2,45.8,Cartão de Débito,5
+255,2026-09-16,Fabi Correia,Rio Vermelho,Salvador,Açaí Premium,500ml,1,26.9,Pix,4
+42,2026-08-23,Diego Santos,Vilas do Atlântico,Lauro de Freitas,Açaí Premium,500ml,1,26.9,Pix,2
+119,2026-08-03,Marcos Brito,Ipitanga,Lauro de Freitas,Açaí Premium,300ml,2,39.8,Pix,5
+153,2026-08-21,Paula Teles,Vilas do Atlântico,Lauro de Freitas,Cupuaçu,300ml,1,15.9,Pix,2
+60,2026-08-19,Yara Gomes,Centro,Lauro de Freitas,Açaí Tradicional,700ml,1,25.9,Cartão de Crédito,2
+9,2026-07-14,Bruno Lima,Barra,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Débito,5
+131,2026-08-31,Otávio Ramos,Barra,Salvador,Açaí com Banana,300ml,1,16.9,Cartão de Crédito,3
+254,2026-07-14,Luana Silva,Barra,Salvador,Açaí com Banana,300ml,1,16.9,Dinheiro,5
+15,2026-08-18,Gustavo Paim,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,700ml,2,51.8,Cartão de Débito,2
+142,2026-09-01,Otávio Ramos,Ipitanga,Lauro de Freitas,Açaí Premium,500ml,2,53.8,Dinheiro,4
+193,2026-08-26,Caio Barreto,Brotas,Salvador,Açaí com Banana,300ml,3,50.7,Cartão de Crédito,4
+167,2026-08-04,Carla Dias,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,500ml,3,59.7,Cartão de Débito,4
+79,2026-08-11,Caio Barreto,Imbuí,Salvador,Açaí Tradicional,500ml,1,19.9,Cartão de Crédito,5
+82,2026-07-26,Rafael Cruz,Itapuã,Salvador,Milkshake de Açaí,300ml,1,17.9,Pix,2
+114,2026-07-12,Ana Souza,Itapuã,Salvador,Açaí Tradicional,300ml,1,14.9,Cartão de Débito,5
+194,2026-09-20,Gustavo Paim,Ipitanga,Lauro de Freitas,Açaí Tradicional,500ml,2,39.8,Não informado,
+70,2026-09-12,Caio Barreto,Barra,Salvador,Açaí Tradicional,500ml,2,39.8,Cartão de Débito,4
+241,2026-07-29,Gustavo Paim,Ondina,Salvador,Açaí Premium,700ml,2,67.8,Cartão de Crédito,4
+232,2026-07-19,Hugo Alves,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,700ml,1,25.9,Cartão de Débito,1
+1,2026-08-02,Eduarda Rocha,Brotas,Salvador,Açaí Tradicional,700ml,1,25.9,Cartão de Crédito,4
+107,2026-08-23,Hugo Alves,Ondina,Salvador,Açaí com Banana,500ml,1,22.9,Cartão de Débito,4
+143,2026-08-21,Caio Barreto,Vilas do Atlântico,Lauro de Freitas,Açaí Tradicional,300ml,3,44.7,Cartão de Crédito,3
+263,2026-08-07,Não informado,Brotas,Salvador,Milkshake de Açaí,500ml,1,23.9,Pix,2
+129,2026-07-19,Hugo Alves,Pituba,Salvador,Açaí com Banana,300ml,1,16.9,Cartão de Crédito,1
+67,2026-08-07,Gabi Nunes,Centro,Lauro de Freitas,Açaí Premium,700ml,1,33.9,Pix,2
+47,2026-07-18,Não informado,Imbuí,Salvador,Açaí com Banana,500ml,1,22.9,Pix,4
+169,2026-08-28,Duda Farias,Imbuí,Salvador,Açaí Tradicional,300ml,3,44.7,Pix,4
+112,2026-08-02,Vitória Lopes,Itapuã,Salvador,Cupuaçu,500ml,1,21.9,Cartão de Débito,
+298,2026-09-21,Hugo Alves,Barra,Salvador,Açaí Tradicional,500ml,1,19.9,Pix,3
+269,2026-08-27,Ana Souza,Vilas do Atlântico,Lauro de Freitas,Cupuaçu,700ml,1,27.9,Pix,2
+161,2026-08-01,Helô Queiroz,Centro,Lauro de Freitas,Açaí Premium,700ml,1,33.9,Cartão de Crédito,
